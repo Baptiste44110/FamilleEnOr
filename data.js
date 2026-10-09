@@ -1,11 +1,11 @@
 const GAME_CONFIG = {
   title: "Une Famille en Or",
-  event: "Anniversaire",
-  name: "Anat & Ophé",
+  event: "MARIAGE",
+  name: "Clem & Margaux",
 
   teams: [
-    "TEAM ANAT",
-    "TEAM OPHE"
+    "TEAM CLEM",
+    "TEAM MARGAUX"
   ]
 };
 
